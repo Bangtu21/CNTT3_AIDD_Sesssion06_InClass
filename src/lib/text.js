@@ -1,7 +1,7 @@
 // Hàm chữ dùng chung cho mã thiết bị và tên người.
 
 // Mã thiết bị chuẩn: bỏ khoảng trắng hai đầu, viết hoa (" lt-2 " thành "LT-2").
-function upperCode(code) {
+function normalizeCode(code) {
   return String(code).trim().toUpperCase();
 }
 
@@ -19,4 +19,4 @@ function sameName(a, b) {
   return clean(a) === clean(b);
 }
 
-module.exports = { upperCode, compareCode, sameName };
+module.exports = { normalizeCode, compareCode, sameName };

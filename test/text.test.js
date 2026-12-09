@@ -1,9 +1,9 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { upperCode, compareCode, sameName } = require('../src/utils/text');
+const { normalizeCode, compareCode, sameName } = require('../src/lib/text');
 
-test('upperCode bỏ khoảng trắng, viết hoa', () => {
-  assert.strictEqual(upperCode(' lt-2 '), 'LT-2');
+test('normalizeCode bỏ khoảng trắng, viết hoa', () => {
+  assert.strictEqual(normalizeCode(' lt-2 '), 'LT-2');
 });
 
 test('compareCode xếp LT-2 trước LT-10', () => {

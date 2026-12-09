@@ -1,5 +1,5 @@
 const http = require('node:http');
-const { replyError } = require('./utils/reply');
+const { replyError } = require('./lib/reply');
 const devices = require('./routes/devices');
 
 // Bảng route: đường dẫn cố định đặt trước đường dẫn có :code.
